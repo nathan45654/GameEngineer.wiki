@@ -1,1 +1,3 @@
-some stuff
+Home
+Getting Started
+Code Breakdown
